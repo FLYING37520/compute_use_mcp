@@ -2,6 +2,8 @@
 
 GUI_MCP 是一个 Windows 优先的本地 MCP stdio 服务，为大模型提供屏幕截图、GPA 图标检测、RapidOCR 文本识别、透明识别叠加层，以及真实鼠标键盘操作。
 
+[在哔哩哔哩观看项目介绍与操作实录](https://www.bilibili.com/video/BV11RSMz3EJj/)
+
 ## 环境与启动
 
 项目按 Python 3.12 和当前验证依赖版本配置。使用本机指定环境：
